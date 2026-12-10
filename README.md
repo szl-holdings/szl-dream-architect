@@ -1,26 +1,3 @@
-# szl-dream-architect (GitHub backing repo: WIRED)
-
-Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/szl-dream-architect](https://huggingface.co/spaces/SZLHOLDINGS/szl-dream-architect), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
-
-## Run it
-
-- ```bash
-docker build -t szl-dream-architect . && docker run -p 7860:7860 szl-dream-architect
-```
-- Live instance: https://huggingface.co/spaces/SZLHOLDINGS/szl-dream-architect
-
-## Alignment facts
-
-- Text files mirrored from the Space tree: 11
-- Skipped (binary or >256KB): Dockerfile. Binaries remain on the Space; nothing was fabricated to fill them.
-- Alignment receipt: SZLHOLDINGS/wave-logs mesh/2026-12-08/ouroboros/github-wiring-lap/
-
-## Original backing README (verbatim, preserved)
-
-> [object Object]
-
-## Space card (from the Space README)
-
 ---
 title: SZL Dream Architect
 emoji: "🌟"

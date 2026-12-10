@@ -1,0 +1,59 @@
+{
+  "files": {
+    "Dockerfile": {
+      "bytes": 248,
+      "sha256": "352312abb309d37f08d60c9b793e335975553dd643c2241a06179dce149a41ca"
+    },
+    "README.md": {
+      "bytes": 4345,
+      "sha256": "85b877bb00f9a9b4b618ade270945048df5e8c1c07238a45b866a5df9e7feb57"
+    },
+    "app.py": {
+      "bytes": 16159,
+      "sha256": "2921edcd95cbd4d47526c2a5efddc57e231beff5344d28e540f8f6956e3f4140"
+    },
+    "assets/holo_stats_3d.svg": {
+      "bytes": 6088,
+      "sha256": "607d61b98131081c829a2d4f24c9e6498d7aa66aee24e60397e749afa9c9cc2c"
+    },
+    "assets/szl-card/mesh-receipts.svg": {
+      "bytes": 6007,
+      "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
+    },
+    "assets/szl-card/org-context.svg": {
+      "bytes": 1744,
+      "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
+    },
+    "holo/banner.svg": {
+      "bytes": 2010,
+      "sha256": "94993744b87659a837560fc2eff55b5b26dc4c2db7ce97857be6d2c40bbaa354"
+    },
+    "holo/chain.svg": {
+      "bytes": 2257,
+      "sha256": "306e40df6029ffcecd13812dbcfcdf4820379412b66a66df9dd4194e9d82b03a"
+    },
+    "holo/holo-manifest-v1-1.json": {
+      "bytes": 500,
+      "sha256": "1619c8c36edf0a14e15d9cbc83d9d6d1d0b36e57184f9e37859e2d6288e863e4"
+    },
+    "holo/holo-manifest-v1-1.json.sig": {
+      "bytes": 294,
+      "sha256": "8446fec47e5201dc7e11235092aa067785fb045e54b2b447565a5d654a3ac127"
+    },
+    "holo/metrics.svg": {
+      "bytes": 3973,
+      "sha256": "5448eba05f57d8dda7b355c9147a7658e81a5ef4692dce78a8adcbff7ff6911b"
+    },
+    "holo/receipt-chain-3d-v1-1.svg": {
+      "bytes": 2067,
+      "sha256": "58f7d3f0c1bd30511d1869d72e63bad3c82cb8d7f6d1b2b8edcb0c28b0251e1e"
+    },
+    "static/index.html": {
+      "bytes": 15382,
+      "sha256": "23b38653d3a37e140accb46d117ad6681bc5b013d00c415bfd0bd252374a6809"
+    }
+  },
+  "revision": "d91908e15d7fd1dbeb1f5b468ca3529b9f533434",
+  "schema": "space-lock/v1",
+  "source": "SZLHOLDINGS/szl-dream-architect"
+}
