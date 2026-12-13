@@ -18,6 +18,10 @@ license: apache-2.0
 
 # SZL Dream Architect
 <!-- HOLO3D:v1 -->
+## Scope and data boundary
+
+Non-clinical status and patient-data or PHI handling are UNKNOWN; the excerpt states no clinical or data-acceptance boundary. The cycle reads public GitHub issues and arXiv paper titles, probes the estate compute plane, and writes signed JSON receipts. It does not change code, models, or data.
+
 ## SZL Holo-Stats 3D
 
 ![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
