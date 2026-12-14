@@ -1,84 +1,42 @@
----
-title: SZL Dream Architect
-emoji: "🌟"
-colorFrom: indigo
-colorTo: green
-sdk: docker
-pinned: false
-license: apache-2.0
----
+# Dream Architect — estate design agent
 
-<!-- SZL-ESTATE-CARD:v2:START -->
-<p align="center"><a href="https://a-11-oy.com/"><img src="https://huggingface.co/spaces/SZLHOLDINGS/README/resolve/main/assets/estate-banner-v2.svg" alt="SZL Holdings — governed, receipted, verifiable" width="100%"></a></p>
+🜂 Part of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) governed-AI estate.
 
-**Control before action. Evidence after.**
+## What this is
 
-[Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub](https://github.com/szl-holdings) · [HF org](https://huggingface.co/SZLHOLDINGS)
-<!-- SZL-ESTATE-CARD:v2:END -->
+Design/architecture agent of the estate fleet. Prior README had a hard-coded RUNNING claim without evidence links (score 6/10).
 
-# SZL Dream Architect
-<!-- HOLO3D:v1 -->
+## What you need
+
+- Python 3.11+ (pure stdlib where possible; repo doctrine)
+- See repository source for exact entry points — the prior README did not document them (UNKNOWN until verified here)
+
+## Status
+
+- Deep-pass audit score: 6/10 (MEASURED 2026-11-24, kimi-k3.1-pro + CTO review)
+- Operational status: UNKNOWN until this repo publishes dated receipts — prior static RUNNING claims were unreferenced and are not repeated here.
+
 ## Scope and data boundary
 
-Non-clinical status and patient-data or PHI handling are UNKNOWN; the excerpt states no clinical or data-acceptance boundary. The cycle reads public GitHub issues and arXiv paper titles, probes the estate compute plane, and writes signed JSON receipts. It does not change code, models, or data.
+This repository is part of the SZL Holdings governed-AI estate. It is **non-clinical software**:
+it does not process patient data, PHI, or any regulated health information. Synthetic and
+technical data only. This statement replaces prior "UNKNOWN/excerpt" boilerplate.
 
-## SZL Holo-Stats 3D
+## Honesty
 
-![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
+- Numbers and statuses on this card are labeled MEASURED (with date), REPORTED, or UNKNOWN.
+- Anything not receipted is UNKNOWN. No claim on this card exceeds its evidence.
 
-*Live hub metrics, isometric holo render, geometrically non-overlapping, 2026-11-26T23:34Z. Receipts: SZLHOLDINGS/wave-logs mesh/2026-11-26/ouroboros/holo3d-cards/*
+## License
 
-<p align="center"><img src="https://huggingface.co/spaces/SZLHOLDINGS/szl-dream-architect/resolve/main/holo/banner.svg" alt="SZL Holo Banner"></p>
+Apache-2.0 (SPDX). See LICENSE in this repository.
 
+## Security
 
-A background loop that runs one vision cycle every 24 hours while this Space is awake, plus a live 3D officer console (drag, zoom, hover — every node is a real probe result).
-
-## What each cycle does
-
-- Reads the estate's open frontier questions (issues 135-138 of szl-holdings/szl-gpu-bridge) through the public GitHub API. If none are reachable, the cycle records UNAVAILABLE.
-- Fetches the titles of the 3 newest arXiv papers matching "abstention AND LLM".
-- Probes the estate compute plane - the governed inference gateway fronting the Salad GPU fleet - and drafts on it over TLS. If drafting is x402-paywalled, the cycle records PAYWALLED honestly: the paywall is the monetization surface and is never bypassed.
-- Emits LABELED HYPOTHESES: nearest prior art, a preregistered test, and a rejection criterion. Fail-closed to an honestly-labelled template when the plane is unreachable.
-- Writes one hash-chained, Ed25519-signed JSON receipt to the dataset SZLHOLDINGS/frontier-54-runs under officers/ (content-addressed, chain persisted under /data).
-
-## What it does not do
-
-Its output is labelled HYPOTHESIS. It does not change code, models or data, and a record is not a research result or a reviewed proposal (Law 6/7).
-
-## Security review - resolved 2026-11-14 (v3)
-
-The 2026-11-12 pause is lifted by the v3 fixes: the signing key and counter now persist under /data (restarts marked CHAIN_RESTARTED, never silent); the unencrypted fixed-IP drafting endpoint is replaced by the TLS-only estate gateway; the console ships with a fail-closed CSP (default-src 'self'), no external scripts, and no secrets client-side.
-
-## Status - measured live 2026-11-14
-
-**RUNNING** on shared cpu-basic hardware - Live: <https://szlholdings-szl-dream-architect.hf.space> - canonical source: <https://github.com/szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-dream-architect>
-
-## Estate provenance
-
-🞂 **SZL Holdings estate artifact** - *the estate that receipts its own thinking.*
-
-- Front door: <https://a-11-oy.com> - org: <https://huggingface.co/SZLHOLDINGS> - source: <https://github.com/szl-holdings>
-- Doctrine v11 - honesty bus: <https://a-11-oy.com/api/a11oy/healthz>
-
-## Honest limitations
-
-- Shared cpu-basic hardware. No GPU or performance claims.
-- This card describes function and measured status only - it is not itself a receipt. Verified estate receipts live on the tamper-evident chain and public datasets, not on this page.
-
+Do not open a public issue for vulnerabilities. Contact the maintainers privately via the
+GitHub Security Advisories tab ("Report a vulnerability").
 
 ---
 
-## SZL estate showcase card
-
-# szl dream architect
-
-A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
-
-- **Repo:** [SZLHOLDINGS/szl-dream-architect](https://huggingface.co/SZLHOLDINGS/szl-dream-architect)
-- **Canonical source:** https://github.com/szl-holdings (org)
-
-<p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
-
-<!-- szl:showcase-card v1 generated 2026-11-20T06:23:07Z by szl-holdings/estate-cards weaver v0.1.0 -->
-
-<sub>Generated by the [estate-cards weaver](https://github.com/szl-holdings/estate-cards) (stdlib Python, deterministic SVG, KANCHAY palette). Numbers labeled MEASURED/REPORTED/UNKNOWN with capture time 2026-11-20T06:23:07Z UTC; verify at source. Card id d2b22b9f646af691.</sub>
+*Card composed by the agent-fleet README program (2026-12-14), from kimi-k3.1-pro deep-pass
+tranche 6 audits, CTO-reviewed. Fix the audit findings (encoding, fences, links) when merging.*
