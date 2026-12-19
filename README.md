@@ -51,7 +51,7 @@ The 2026-11-12 pause is lifted by the v3 fixes: the signing key and counter now 
 
 ## Status - measured live 2026-11-14
 
-**RUNNING** on shared cpu-basic hardware - Live: <https://szlholdings-szl-dream-architect.hf.space> - canonical source: <https://github.com/szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-dream-architect>
+**RUNNING** on shared cpu-basic hardware - Live: <https://szlholdings-szl-dream-architect.hf.space> - canonical source: `szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-dream-architect` (private repository; link removed)
 
 ## Estate provenance
 
