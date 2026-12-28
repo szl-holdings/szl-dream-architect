@@ -1,6 +1,6 @@
 {
  "source": "SZLHOLDINGS/szl-dream-architect",
- "schema": "space-lock/v1",
+ "schema": "space-lock/v2",
  "revision": "3a412e1db7529cc22fe2338dd95e22e6a6805c22",
  "files": {
   "Dockerfile": {
@@ -55,5 +55,8 @@
    "bytes": 15382,
    "sha256": "23b38653d3a37e140accb46d117ad6681bc5b013d00c415bfd0bd252374a6809"
   }
+ },
+ "source_to_local": {
+  "README.md": "upstream/README.md.txt"
  }
 }
