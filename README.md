@@ -74,7 +74,7 @@ The 2026-11-12 pause is lifted by the v3 fixes: the signing key and counter now 
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/szl-dream-architect](https://huggingface.co/SZLHOLDINGS/szl-dream-architect)
+- **Repo:** [SZLHOLDINGS/szl-dream-architect](https://huggingface.co/spaces/SZLHOLDINGS/szl-dream-architect)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
