@@ -2,7 +2,7 @@
 
 [Hugging Face snapshot](https://huggingface.co/spaces/SZLHOLDINGS/szl-dream-architect/tree/3a412e1db7529cc22fe2338dd95e22e6a6805c22) · [file digests and path mapping](SPACE_LOCK.json)
 
-This backing repository preserves the Space at the linked revision. It does not publish to Hugging Face. The lock covers all 13 files from that snapshot except the provider's LFS attributes. The GitHub license, tools, workflows, lock, wire records and root README are local metadata.
+This backing repository preserves the Space at the linked revision. It does not publish to Hugging Face. `SPACE_LOCK.json` covers 13 of the 15 files in the pinned Space. It excludes the provider’s `.gitattributes` and `LICENSE`. GitHub maintains its own `LICENSE`, which matches the pinned Space license at Git blob `778ab935d42c48187da6200716370995e25df96f`. The tools, workflows, lock, wire records and root README are local metadata.
 
 The upstream `README.md` is preserved byte-for-byte at `upstream/README.md.txt`. The `space-lock/v2` record maps that source path to its local path; all other source paths are unchanged. Its original byte count and SHA-256 remain in the lock. The root README retains the local correction that removes the link to the private canonical repository. The archived card is historical source text and may contain obsolete references; it is not a current link or service-status assertion.
 
