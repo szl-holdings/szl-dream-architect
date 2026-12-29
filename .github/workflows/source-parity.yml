@@ -15,3 +15,5 @@ jobs:
           persist-credentials: false
       - name: Verify the pinned Space mirror and parse Python and JSON
         run: python3 -I -B tools/check_mirror.py
+      - name: Test byte integrity and source-to-local path coverage
+        run: python3 -I -B -m unittest discover -s tools -p 'test_check_mirror.py' -v

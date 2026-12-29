@@ -17,6 +17,11 @@ license: apache-2.0
 <!-- SZL-ESTATE-CARD:v2:END -->
 
 # SZL Dream Architect
+
+This GitHub README includes local documentation edits. The unmodified, pinned
+Space card is retained as [source text](upstream/README.md.txt); [WIRE.md](WIRE.md)
+describes its revision, byte verification and the scope of this mirror.
+
 <!-- HOLO3D:v1 -->
 ## Scope and data boundary
 
